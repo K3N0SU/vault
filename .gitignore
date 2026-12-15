@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.next/
+build/
+coverage/
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.env
+test-results/
+playwright-report/
+scripts/_*
